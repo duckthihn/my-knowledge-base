@@ -91,3 +91,9 @@
 - Updated: SCHEMA.md, outputs/iceberg-how-it-works-and-use-cases.md, outputs/delta-lake-vs-iceberg.md, outputs/aws-glue-pyspark-best-practices.md, outputs/broadcast-join-mechanics.md, outputs/spark-coalesce-guide.md
 
 
+
+## [2026-12-18] ingest | Data Engineering Fundamentals
+- Source: raw/data engineering fundamentals.md
+- Created: [[data-engineering-fundamentals]], [[data-modeling-and-formats]], [[database-performance-optimization]], [[data-skew]]
+- Updated: [[lakehouse-architecture]], [[query-io-optimizations]], [[spark-partitioning-and-shuffle]], [[index.md]]
+- Contradictions: none

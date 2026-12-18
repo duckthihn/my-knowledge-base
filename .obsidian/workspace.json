@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "f39fe2e7ab885dd1",
+        "id": "66e73856db533039",
         "type": "tabs",
         "children": [
           {
-            "id": "23d098b6e90ccf8a",
+            "id": "4910128894f76fcd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/user guide.md",
+                "file": "raw/aws-s3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "user guide"
-            }
-          },
-          {
-            "id": "6bfc7e7e6207e899",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Công thức KPI nhân sự (schema group_hr).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Công thức KPI nhân sự (schema group_hr)"
+              "title": "aws-s3"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -175,6 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "raw/aws-s3.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,35 +168,56 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "7bbb1f75559e40ae",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 435.9283447265625
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "graph:Open graph view": false
+      "graph:Open graph view": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6bfc7e7e6207e899",
+  "active": "4910128894f76fcd",
   "lastOpenFiles": [
+    "raw/aws-s3.md",
+    "PROMPTS.md",
+    "wiki/problems/data-skew.md",
+    "wiki/concepts/database-performance-optimization.md",
+    "wiki/concepts/data-modeling-and-formats.md",
+    "wiki/sources/data-engineering-fundamentals.md",
+    "raw/data engineering fundamentals.md",
+    "raw/assets/Pasted image 20261218104358.png",
+    "raw/Công thức & nguồn dữ liệu.md",
+    "README.md",
+    "raw/assets/Pasted image 20261218104022.png",
+    "raw/learn-spark.md",
+    "SCHEMA.md",
+    "raw/user guide.md",
     "Công thức tính KPI.md",
     "Công thức KPI nhân sự (schema group_hr).md",
     "Công thức tính KPI 1.md",
     "raw/data dictionary - bronze.md",
-    "raw/Untitled.md",
-    "raw/user guide.md",
-    "raw/Công thức & nguồn dữ liệu.md",
     "outputs/spark-coalesce-guide.md",
     "outputs/iceberg-how-it-works-and-use-cases.md",
     "outputs/delta-lake-vs-iceberg.md",
@@ -221,15 +228,6 @@
     "wiki/concepts/query-io-optimizations.md",
     "wiki/concepts/spark-execution-model.md",
     "wiki/concepts/spark-partitioning-and-shuffle.md",
-    "raw/aws-glue.md",
-    "raw/aws-lake-formation.md",
-    "raw/bài toán automation optimize data lakehouse (iceberg, delta lake, hudi).md",
-    "raw/aws-athena.md",
-    "raw/apache-iceberg.md",
-    "wiki/log.md",
-    "wiki/index.md",
-    "raw/glue-pyspark-coding-template.md",
-    "raw/apache-parquet.md",
     "raw/assets/Pasted image 20261115024734.png",
     "raw/assets/Pasted image 20261114134958.png",
     "raw/assets/Pasted image 20261114134748.png",

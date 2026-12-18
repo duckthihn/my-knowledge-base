@@ -1,0 +1,35 @@
+# use cases
+- backup and storage
+- disaster recovery
+- archive
+- hybrid cloud storage
+- application hosting
+- media hosting
+- data lakes & big data analytics
+- software delivery
+- static website
+# buckets
+- store objects (files)
+- defined at the region level
+- naming:
+	- shared global namespace
+	- account regional namespace
+- name constraints:
+	- no uppercase, no underscore
+	- not an IP
+	- must start with lowercase letter or number
+	- must NOT start with the prefix xn--
+	- must NOT end with the suffix -s3alias
+# objects
+- objects (files) have a Key
+- key = full path:
+	- s3://my-bucket/my_file.txt
+	- s3://my-bucket/my_folder1/another_folder/my_file.txt
+- ==> prefix + object name
+- no concept of "directories" within buckets
+- object values = content of the body
+	- max size = 50TB
+	- if size > 5GBB, ===> must use "multi-part upload"
+- metadata
+- tags
+- version ID (if versioning is enabled)
