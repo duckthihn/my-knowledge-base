@@ -64,3 +64,13 @@ encrypt objects in S3 using encryption keys
 ![[Pasted image 20261218143239.png]]
 ![[Pasted image 20261218143330.png]]
 
+# versioning
+- enabled at the bucket level
+- same key overwrite will change the "version": 1,2,3...
+- it is best practice to version your buckets
+	- protect against unintended deletes (ability to restore a version)
+	- easy roll back to previous version
+- notes:
+	- any file that is not versioned prior to enabling versioning will have version "null"
+	- suspending versioning does not delete the previous versions
+	- 
