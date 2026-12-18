@@ -97,3 +97,8 @@
 - Created: [[data-engineering-fundamentals]], [[data-modeling-and-formats]], [[database-performance-optimization]], [[data-skew]]
 - Updated: [[lakehouse-architecture]], [[query-io-optimizations]], [[spark-partitioning-and-shuffle]], [[index.md]]
 - Contradictions: none
+
+## [2026-12-18] lint | Full vault lint check
+- Issues found: 0 broken links, 0 orphans, 0 frontmatter/citation issues, 0 index drift; 13 pages >800 words (kept as-is), 6 un-ingested raw files (`raw/aws-s3.md`, `raw/bài toán crawling data.md`, `raw/Công thức & nguồn dữ liệu.md`, `raw/data dictionary - bronze.md`, `raw/glue-pyspark-coding-template.md`, `raw/user guide.md`)
+- Fixed: none (no structural issues; logged audit)
+- Contradictions: none
