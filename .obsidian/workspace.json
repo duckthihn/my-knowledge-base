@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 255.35966110229492
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "a506ff628c3e30d5",
@@ -184,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 435.9283447265625
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,6 +202,12 @@
   },
   "active": "4910128894f76fcd",
   "lastOpenFiles": [
+    "raw/assets/Pasted image 20261218143330.png",
+    "raw/assets/Pasted image 20261218143239.png",
+    "raw/assets/Pasted image 20261218143220.png",
+    "raw/assets/Pasted image 20261218143152.png",
+    "raw/assets/Pasted image 20261218143134.png",
+    "raw/assets/Pasted image 20261218143125.png",
     "raw/aws-s3.md",
     "PROMPTS.md",
     "wiki/problems/data-skew.md",
@@ -227,14 +235,11 @@
     "wiki/sources/apache-iceberg.md",
     "wiki/concepts/query-io-optimizations.md",
     "wiki/concepts/spark-execution-model.md",
-    "wiki/concepts/spark-partitioning-and-shuffle.md",
     "raw/assets/Pasted image 20261115024734.png",
     "raw/assets/Pasted image 20261114134958.png",
     "raw/assets/Pasted image 20261114134748.png",
-    "raw/assets/Pasted image 20261114134621.png",
     "Untitled.base",
     "wiki/topics",
-    "raw/assets/Pasted image 20261113165327.png",
     "raw/raw/assets",
     "raw/raw",
     "references",
