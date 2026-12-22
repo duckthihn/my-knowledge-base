@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/aws-s3.md",
+                "file": "raw/newtecons/assessments phase.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "aws-s3"
+              "title": "assessments phase"
             }
           }
         ]
@@ -200,13 +200,15 @@
   },
   "active": "4910128894f76fcd",
   "lastOpenFiles": [
+    "raw/aws-s3.md",
+    "raw/newtecons/assessments phase.md",
+    "raw/newtecons",
     "raw/assets/Pasted image 20261218143330.png",
     "raw/assets/Pasted image 20261218143239.png",
     "raw/assets/Pasted image 20261218143220.png",
     "raw/assets/Pasted image 20261218143152.png",
     "raw/assets/Pasted image 20261218143134.png",
     "raw/assets/Pasted image 20261218143125.png",
-    "raw/aws-s3.md",
     "PROMPTS.md",
     "wiki/problems/data-skew.md",
     "wiki/concepts/database-performance-optimization.md",
@@ -235,7 +237,6 @@
     "wiki/concepts/spark-execution-model.md",
     "raw/assets/Pasted image 20261115024734.png",
     "raw/assets/Pasted image 20261114134958.png",
-    "raw/assets/Pasted image 20261114134748.png",
     "Untitled.base",
     "wiki/topics",
     "raw/raw/assets",
@@ -244,7 +245,6 @@
     "wiki/problems",
     "wiki/entities",
     "wiki/concepts",
-    "wiki/sources",
-    "raw/assets"
+    "wiki/sources"
   ]
 }
