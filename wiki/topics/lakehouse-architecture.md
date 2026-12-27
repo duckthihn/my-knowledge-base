@@ -2,8 +2,8 @@
 type: topic
 title: Lakehouse Architecture
 created: 2026-11-13
-updated: 2026-11-15
-sources: ["[[apache-iceberg]]", "[[apache-parquet]]", "[[aws-glue]]", "[[aws-lake-formation]]", "[[aws-athena]]", "[[lakehouse-automation-optimize]]"]
+updated: 2026-12-18
+sources: ["[[apache-iceberg]]", "[[apache-parquet]]", "[[aws-glue]]", "[[aws-lake-formation]]", "[[aws-athena]]", "[[lakehouse-automation-optimize]]", "[[data-engineering-fundamentals]]"]
 tags: [lakehouse, architecture, iceberg, parquet, data-lake, data-warehouse, aws, optimization]
 status: stable
 ---
@@ -203,3 +203,5 @@ To eliminate manual maintenance overhead, modern lakehouse platforms deploy auto
 - [[aws-athena-architecture-and-cost]]
 - [[aws-glue-architecture-and-dpu]]
 - [[spark-execution-model]]
+- [[data-engineering-fundamentals]]
+- [[data-modeling-and-formats]]

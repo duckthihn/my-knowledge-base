@@ -2,8 +2,8 @@
 type: concept
 title: Query I/O Optimizations in Columnar Storage
 created: 2026-11-13
-updated: 2026-11-13
-sources: ["[[apache-parquet]]", "[[learn-spark]]", "[[apache-iceberg]]", "[[aws-athena]]"]
+updated: 2026-12-18
+sources: ["[[apache-parquet]]", "[[learn-spark]]", "[[apache-iceberg]]", "[[aws-athena]]", "[[data-engineering-fundamentals]]"]
 tags: [parquet, spark, optimization, predicate-pushdown, column-pruning, performance, sorting]
 status: stable
 ---
@@ -105,3 +105,5 @@ To maximize I/O efficiency, align physical file sizing with computational parall
 - [[spark-partitioning-and-shuffle]]
 - [[spark-execution-model]]
 - [[debugging-slow-spark-jobs]]
+- [[data-engineering-fundamentals]]
+- [[database-performance-optimization]]

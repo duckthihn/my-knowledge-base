@@ -11,14 +11,10 @@
             "id": "0065c5fcbc86d6ed",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/log.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "log"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -167,13 +163,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "57cda69c6d6bb195",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,13 +195,31 @@
   },
   "active": "0065c5fcbc86d6ed",
   "lastOpenFiles": [
+    "wiki/log.md",
+    "wiki/sources/data-engineering-fundamentals.md",
+    "wiki/problems/data-skew.md",
+    "wiki/concepts/database-performance-optimization.md",
+    "wiki/concepts/data-modeling-and-formats.md",
+    "raw/user guide.md",
+    "raw/newtecons/assessments phase.md",
+    "raw/newtecons",
+    "raw/data engineering fundamentals.md",
+    "raw/data dictionary - bronze.md",
+    "raw/aws-s3.md",
+    "raw/assets/Pasted image 20261218143330.png",
+    "raw/assets/Pasted image 20261218143239.png",
+    "raw/assets/Pasted image 20261218143220.png",
+    "raw/assets/Pasted image 20261218143152.png",
+    "raw/assets/Pasted image 20261218143134.png",
+    "raw/assets/Pasted image 20261218143125.png",
+    "raw/assets/Pasted image 20261218104358.png",
+    "raw/assets/Pasted image 20261218104022.png",
+    "raw/Công thức & nguồn dữ liệu.md",
     "outputs/spark-coalesce-guide.md",
     "outputs/aws-glue-pyspark-best-practices.md",
     "wiki/entities/trino.md",
     "raw/assets/Pasted image 20261115024734.png",
     "raw/assets/Pasted image 20261114134958.png",
-    "raw/assets/Pasted image 20261114134748.png",
-    "raw/assets/Pasted image 20261114134621.png",
     "outputs/broadcast-join-mechanics.md",
     "wiki/entities/aws-glue-platform.md",
     "raw/apache-iceberg.md",
@@ -209,17 +233,6 @@
     "outputs/iceberg-how-it-works-and-use-cases.md",
     "wiki/concepts/athena-partition-projection.md",
     "wiki/entities/aws-lake-formation-service.md",
-    "wiki/entities/aws-athena-service.md",
-    "wiki/sources/learn-spark.md",
-    "wiki/problems/athena-query-optimization-and-cost.md",
-    "SCHEMA.md",
-    "wiki/sources/apache-iceberg.md",
-    "wiki/concepts/aws-athena-architecture-and-cost.md",
-    "wiki/sources/aws-athena.md",
-    "wiki/entities/apache-parquet-format.md",
-    "wiki/entities/apache-spark.md",
-    "wiki/problems/parquet-small-files-problem.md",
-    "raw/assets/Pasted image 20261113165327.png",
     "raw/raw/assets",
     "raw/raw",
     "references",
@@ -227,7 +240,6 @@
     "wiki/entities",
     "wiki/concepts",
     "wiki/sources",
-    "raw/assets",
-    "outputs"
+    "raw/assets"
   ]
 }

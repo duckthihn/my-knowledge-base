@@ -8,6 +8,7 @@
 - [[aws-lake-formation]] — AWS Lake Formation: Data Lake Security and Governance
 - [[aws-athena]] — AWS Athena: Serverless Interactive Query Service
 - [[lakehouse-automation-optimize]] — Automation Optimize Data Lakehouse (Iceberg, Delta Lake, Hudi)
+- [[data-engineering-fundamentals]] — Data Engineering Fundamentals (personal notes)
 
 ## Concepts
 - [[spark-execution-model]] — Spark Execution Model and DAG
@@ -24,6 +25,8 @@
 - [[lake-formation-security-model]] — Lake Formation Security Model and Access Control
 - [[aws-athena-architecture-and-cost]] — AWS Athena Architecture and Cost Model
 - [[athena-partition-projection]] — Athena Partition Projection
+- [[data-modeling-and-formats]] — Data Modeling, Formats, and Governance Fundamentals
+- [[database-performance-optimization]] — Database Performance Optimization
 
 ## Entities
 - [[apache-spark]] — Apache Spark Architecture
@@ -42,6 +45,7 @@
 - [[aws-glue-job-optimization]] — AWS Glue Job Optimization and Cost Reduction
 - [[lake-formation-access-denied-and-migration]] — Troubleshooting Lake Formation Access Denied and IAM Migration
 - [[athena-query-optimization-and-cost]] — Athena Query Cost Reduction and Data Layout Strategies
+- [[data-skew]] — Data Skew in Distributed Computing
 
 ## Topics
 - [[lakehouse-architecture]] — Lakehouse Architecture: storage stack, Iceberg internals, AWS stack, format comparison, when to use

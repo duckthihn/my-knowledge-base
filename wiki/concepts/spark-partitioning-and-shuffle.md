@@ -2,8 +2,8 @@
 type: concept
 title: Spark Partitioning and Shuffle Optimization
 created: 2026-11-13
-updated: 2026-11-13
-sources: ["[[learn-spark]]", "[[apache-parquet]]", "[[aws-glue]]"]
+updated: 2026-12-18
+sources: ["[[learn-spark]]", "[[apache-parquet]]", "[[aws-glue]]", "[[data-engineering-fundamentals]]"]
 tags: [spark, pyspark, partitioning, shuffle, optimization, performance]
 status: stable
 ---
@@ -94,3 +94,6 @@ A disciplined PySpark engineer checks these three questions before and after eve
 - [[debugging-slow-spark-jobs]]
 - [[adaptive-query-execution]]
 - [[apache-spark]]
+- [[data-engineering-fundamentals]]
+- [[data-skew]]
+- [[database-performance-optimization]]
