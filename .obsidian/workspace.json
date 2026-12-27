@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f39fe2e7ab885dd1",
+        "id": "8064f18efc435576",
         "type": "tabs",
         "children": [
           {
-            "id": "23d098b6e90ccf8a",
+            "id": "0065c5fcbc86d6ed",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "outputs/spark-coalesce-guide.md",
-                "mode": "preview",
+                "file": "wiki/log.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "spark-coalesce-guide"
+              "title": "log"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 255.35966110229492
+    "width": 226
   },
   "right": {
     "id": "a506ff628c3e30d5",
@@ -177,50 +177,48 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "graph:Open graph view": false
+      "graph:Open graph view": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "23d098b6e90ccf8a",
+  "active": "0065c5fcbc86d6ed",
   "lastOpenFiles": [
-    "outputs/iceberg-how-it-works-and-use-cases.md",
-    "outputs/delta-lake-vs-iceberg.md",
     "outputs/spark-coalesce-guide.md",
-    "outputs/broadcast-join-mechanics.md",
     "outputs/aws-glue-pyspark-best-practices.md",
-    "wiki/problems/aws-glue-job-optimization.md",
-    "wiki/sources/apache-iceberg.md",
-    "wiki/concepts/query-io-optimizations.md",
-    "wiki/concepts/spark-execution-model.md",
-    "wiki/concepts/spark-partitioning-and-shuffle.md",
-    "raw/aws-glue.md",
-    "raw/aws-lake-formation.md",
-    "raw/bài toán automation optimize data lakehouse (iceberg, delta lake, hudi).md",
-    "raw/aws-athena.md",
-    "raw/apache-iceberg.md",
-    "wiki/log.md",
-    "wiki/index.md",
-    "raw/glue-pyspark-coding-template.md",
-    "raw/apache-parquet.md",
-    "README.md",
-    "wiki/sources/aws-athena.md",
-    "PROMPTS.md",
-    "SCHEMA.md",
-    "raw/bài toán crawling data.md",
-    "wiki/sources/lakehouse-automation-optimize.md",
-    "wiki/concepts/automated-lakehouse-optimization.md",
+    "wiki/entities/trino.md",
     "raw/assets/Pasted image 20261115024734.png",
     "raw/assets/Pasted image 20261114134958.png",
     "raw/assets/Pasted image 20261114134748.png",
     "raw/assets/Pasted image 20261114134621.png",
-    "Untitled.base",
+    "outputs/broadcast-join-mechanics.md",
+    "wiki/entities/aws-glue-platform.md",
+    "raw/apache-iceberg.md",
+    "wiki/entities/apache-iceberg-format.md",
+    "outputs/delta-lake-vs-iceberg.md",
+    "wiki/topics/lakehouse-architecture.md",
+    "wiki/concepts/adaptive-query-execution.md",
+    "wiki/entities/delta-lake.md",
+    "README.md",
     "wiki/topics",
+    "outputs/iceberg-how-it-works-and-use-cases.md",
+    "wiki/concepts/athena-partition-projection.md",
+    "wiki/entities/aws-lake-formation-service.md",
+    "wiki/entities/aws-athena-service.md",
+    "wiki/sources/learn-spark.md",
+    "wiki/problems/athena-query-optimization-and-cost.md",
+    "SCHEMA.md",
+    "wiki/sources/apache-iceberg.md",
+    "wiki/concepts/aws-athena-architecture-and-cost.md",
+    "wiki/sources/aws-athena.md",
+    "wiki/entities/apache-parquet-format.md",
+    "wiki/entities/apache-spark.md",
+    "wiki/problems/parquet-small-files-problem.md",
     "raw/assets/Pasted image 20261113165327.png",
     "raw/raw/assets",
     "raw/raw",
@@ -229,6 +227,7 @@
     "wiki/entities",
     "wiki/concepts",
     "wiki/sources",
-    "raw/assets"
+    "raw/assets",
+    "outputs"
   ]
 }
